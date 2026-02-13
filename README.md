@@ -10,7 +10,7 @@ A Python-based system for capturing and automating leads from multiple channels 
 - Instant notifications via email and WhatsApp
 - Custom Python workflow engine (replacing n8n)
 - 30-day performance tracking
-- **Multi-Tenant Architecture:** Supports data isolation for multiple clients using JWT authentication.
+- **Multi-Tenant Architecture:** Supports data isolation for multiple clients using JWT authentication
 
 ## Tech Stack
 
