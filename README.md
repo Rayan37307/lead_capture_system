@@ -27,7 +27,7 @@ A Python-based system for capturing and automating leads from multiple channels 
 
 ### Prerequisites
 
-- Docker and Docker Compose
+- Docker and Docker Compos
 - Python 3.8+
 - MongoDB (if running locally without Docker)
 
